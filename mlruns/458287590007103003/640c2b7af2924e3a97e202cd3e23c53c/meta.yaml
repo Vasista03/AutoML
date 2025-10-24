@@ -1,0 +1,15 @@
+artifact_uri: file:///d:/Coursework/AutoML/mlruns/458287590007103003/640c2b7af2924e3a97e202cd3e23c53c/artifacts
+end_time: 1761314033698
+entry_point_name: ''
+experiment_id: '458287590007103003'
+lifecycle_stage: active
+run_id: 640c2b7af2924e3a97e202cd3e23c53c
+run_name: Stacking Classifier
+run_uuid: 640c2b7af2924e3a97e202cd3e23c53c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761314032015
+status: 3
+tags: []
+user_id: Sravanthi

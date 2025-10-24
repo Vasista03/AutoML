@@ -1,0 +1,15 @@
+artifact_uri: file:///d:/Coursework/AutoML/mlruns/458287590007103003/54bd3befe9424cb186b210b4db5ffbb9/artifacts
+end_time: 1761314171834
+entry_point_name: ''
+experiment_id: '458287590007103003'
+lifecycle_stage: active
+run_id: 54bd3befe9424cb186b210b4db5ffbb9
+run_name: Gradient Boosting Classifier
+run_uuid: 54bd3befe9424cb186b210b4db5ffbb9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761314170900
+status: 3
+tags: []
+user_id: Sravanthi

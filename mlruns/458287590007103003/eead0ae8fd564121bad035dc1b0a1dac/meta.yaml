@@ -1,0 +1,15 @@
+artifact_uri: file:///d:/Coursework/AutoML/mlruns/458287590007103003/eead0ae8fd564121bad035dc1b0a1dac/artifacts
+end_time: 1761314176038
+entry_point_name: ''
+experiment_id: '458287590007103003'
+lifecycle_stage: active
+run_id: eead0ae8fd564121bad035dc1b0a1dac
+run_name: Ada Boost Classifier
+run_uuid: eead0ae8fd564121bad035dc1b0a1dac
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761314175313
+status: 3
+tags: []
+user_id: Sravanthi

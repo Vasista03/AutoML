@@ -1,0 +1,15 @@
+artifact_uri: file:///d:/Coursework/AutoML/mlruns/458287590007103003/bf7eb87fbbef42c3a382369f18e58d54/artifacts
+end_time: 1761314271152
+entry_point_name: ''
+experiment_id: '458287590007103003'
+lifecycle_stage: active
+run_id: bf7eb87fbbef42c3a382369f18e58d54
+run_name: Light Gradient Boosting Machine
+run_uuid: bf7eb87fbbef42c3a382369f18e58d54
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761314270203
+status: 3
+tags: []
+user_id: Sravanthi

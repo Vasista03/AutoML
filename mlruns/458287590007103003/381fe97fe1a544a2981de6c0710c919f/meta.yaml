@@ -1,0 +1,15 @@
+artifact_uri: file:///d:/Coursework/AutoML/mlruns/458287590007103003/381fe97fe1a544a2981de6c0710c919f/artifacts
+end_time: 1761314169589
+entry_point_name: ''
+experiment_id: '458287590007103003'
+lifecycle_stage: active
+run_id: 381fe97fe1a544a2981de6c0710c919f
+run_name: Naive Bayes
+run_uuid: 381fe97fe1a544a2981de6c0710c919f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761314168788
+status: 3
+tags: []
+user_id: Sravanthi

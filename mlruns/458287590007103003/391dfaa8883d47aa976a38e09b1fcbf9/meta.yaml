@@ -1,0 +1,15 @@
+artifact_uri: file:///d:/Coursework/AutoML/mlruns/458287590007103003/391dfaa8883d47aa976a38e09b1fcbf9/artifacts
+end_time: 1761314176990
+entry_point_name: ''
+experiment_id: '458287590007103003'
+lifecycle_stage: active
+run_id: 391dfaa8883d47aa976a38e09b1fcbf9
+run_name: Random Forest Classifier
+run_uuid: 391dfaa8883d47aa976a38e09b1fcbf9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761314176251
+status: 3
+tags: []
+user_id: Sravanthi

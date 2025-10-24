@@ -1,0 +1,6 @@
+artifact_location: file:///d:/Coursework/AutoML/mlruns/458287590007103003
+creation_time: 1761313983543
+experiment_id: '458287590007103003'
+last_update_time: 1761313983543
+lifecycle_stage: active
+name: loan_default_prediction
